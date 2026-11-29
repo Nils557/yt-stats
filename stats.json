@@ -1,0 +1,22 @@
+{
+  "updated": "2026-11-29T19:44:11+00:00",
+  "total_views": 1895648,
+  "total_subscribers": 980,
+  "bots": {
+    "nature": {
+      "views": 723761,
+      "subscribers": 332,
+      "stale": false
+    },
+    "lookcloser": {
+      "views": 420556,
+      "subscribers": 114,
+      "stale": false
+    },
+    "ball": {
+      "views": 751331,
+      "subscribers": 534,
+      "stale": false
+    }
+  }
+}
