@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-08T04:23:31+00:00",
-  "total_views": 2059891,
-  "total_subscribers": 1046,
+  "updated": "2026-12-09T04:23:30+00:00",
+  "total_views": 2075680,
+  "total_subscribers": 1055,
   "bots": {
     "nature": {
-      "views": 748292,
+      "views": 750556,
       "subscribers": 339,
       "stale": false
     },
     "lookcloser": {
-      "views": 466691,
-      "subscribers": 136,
+      "views": 469070,
+      "subscribers": 139,
       "stale": false
     },
     "ball": {
-      "views": 844908,
-      "subscribers": 571,
+      "views": 856054,
+      "subscribers": 577,
       "stale": false
     }
   }
